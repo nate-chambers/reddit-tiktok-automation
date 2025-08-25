@@ -1,0 +1,6 @@
+praw
+google-cloud-texttospeech
+python-dotenv
+srt
+requests
+moviepy
